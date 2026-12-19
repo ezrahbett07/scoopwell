@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — warm creamery tones, deliberately not generic blue */
+  --color-cream-50: #fffaf3;
+  --color-cream-100: #fdf3e7;
+  --color-cream-200: #f6e6d3;
+  --color-ink: #2b2118;
+  --color-ink-soft: #6b5d4f;
+
+  --color-berry: #e5567c;
+  --color-berry-deep: #c93a63;
+  --color-mint: #3aa88f;
+  --color-mint-deep: #2a7d68;
+  --color-butter: #f2b93d;
+  --color-cocoa: #6b4a33;
+  --color-caramel: #c98a4b;
+
+  --font-display: var(--font-fraunces), "Georgia", "Times New Roman", serif;
+  --font-body: var(--font-nunito), "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-berry);
+  color: white;
+}
